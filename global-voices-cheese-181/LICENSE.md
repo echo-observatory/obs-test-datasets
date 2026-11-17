@@ -12,7 +12,7 @@ Only articles whose pages carry the Global Voices CC BY 3.0 notice were included
 
 ## Dataset compilation
 
-The selection, cleaning and metadata (the CSV structure, the `word_count`, `cheese_mentions` and `attribution` columns, and `DATASET.md`) are also released under **CC BY 3.0**, so the whole dataset can be reused under one set of terms.
+The selection, cleaning and metadata (the CSV structure, the `attribution` column, and `README.md`) are also released under **CC BY 3.0**, so the whole dataset can be reused under one set of terms.
 
 ## How to give credit
 

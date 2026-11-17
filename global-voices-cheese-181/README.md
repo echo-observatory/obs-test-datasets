@@ -1,4 +1,4 @@
-# Global Voices "cheese" corpus: dataset facts
+# Global Voices "cheese" corpus
 
 English-language news articles from [Global Voices](https://globalvoices.org) that match the site search for "cheese", filtered for licence, authorship and length. Collected on 2026-11-17.
 
@@ -12,7 +12,7 @@ English-language news articles from [Global Voices](https://globalvoices.org) th
 | Date range | 2006-01-07 to 2026-01-20 |
 | Distinct authors | 84 |
 | Language | English |
-| Licence | CC BY 3.0 (see LICENSE.md) |
+| Licence | CC BY 3.0 (see [LICENSE.md](LICENSE.md)) |
 | File | `globalvoices_cheese_en_ccby.csv` (UTF-8, all fields quoted, one row per article) |
 
 ## Columns
@@ -27,8 +27,6 @@ English-language news articles from [Global Voices](https://globalvoices.org) th
 | `language` | Always `en` |
 | `license`, `license_url` | CC BY 3.0 |
 | `attribution` | Ready-to-use credit line in the form Global Voices asks for |
-| `word_count` | Whitespace-separated tokens in `text` |
-| `cheese_mentions` | Occurrences of "chees…" (cheese, cheeses, cheesy…) in title + text |
 | `text` | Article body as plain text, HTML removed, paragraphs separated by blank lines |
 
 ## How the data was selected
@@ -46,10 +44,12 @@ Notes:
 - **Licence**: every kept article page carries the Global Voices CC BY 3.0 notice. Articles that say they were republished from partner outlets, or first published elsewhere, were excluded, since Global Voices only licenses its own content under CC BY.
 - **Author**: articles posted under institutional accounts (Global Voices, Guest Contributor, RuNet Echo, Akhal-Tech Collective) were excluded. A few kept bylines are pseudonyms or usernames (e.g. "Senor Pablo", "Karlo"), as published by Global Voices.
 - **Length**: articles under 200 words were excluded; these were mostly very short early blog-roundup posts.
-- The site search matches "cheese" anywhere in a post, including blog names (e.g. the Barbadian blog *Cheese-on-bread!*, often quoted in Caribbean roundups) and photo captions. Many articles are therefore not about cheese; use `cheese_mentions` to filter.
+- The site search matches "cheese" anywhere in a post, including blog names (e.g. the Barbadian blog *Cheese-on-bread!*, often quoted in Caribbean roundups) and photo captions. Many articles are therefore not about cheese (see the mention counts below).
 - `text` includes image captions and photo credits as they appear in the article. Images themselves are not included (they often have separate licences).
 
 ## Cheese mentions
+
+Mentions are words starting with "chees" (cheese, cheeses, cheesy…), case-insensitive, counted in title and text.
 
 | Mentions | Articles |
 |---|---|
