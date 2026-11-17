@@ -2,7 +2,7 @@
 
 ## Article texts
 
-The article texts in `globalvoices_cheese_en_ccby.csv` (columns `title` and `text`) were written by the authors named in the `author` column and first published by [Global Voices](https://globalvoices.org). Global Voices publishes its own content under the **Creative Commons Attribution 3.0 Unported licence (CC BY 3.0)**.
+The article texts in `globalvoices_cheese_en_ccby.csv` and `articles.jsonl` (`title` and `text`) were written by the authors named in the `author` column and first published by [Global Voices](https://globalvoices.org). Global Voices publishes its own content under the **Creative Commons Attribution 3.0 Unported licence (CC BY 3.0)**.
 
 - Licence summary: https://creativecommons.org/licenses/by/3.0/
 - Full legal code: https://creativecommons.org/licenses/by/3.0/legalcode
