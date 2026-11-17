@@ -13,7 +13,7 @@ English-language news articles from [Global Voices](https://globalvoices.org) th
 | Distinct authors | 84 |
 | Language | English |
 | Licence | CC BY 3.0 (see [LICENSE.md](LICENSE.md)) |
-| File | `globalvoices_cheese_en_ccby.csv` (UTF-8, all fields quoted, one row per article) |
+| Files | `globalvoices_cheese_en_ccby.csv` (UTF-8, all fields quoted, one row per article); `articles.jsonl`, the same records with the columns as string fields, one article per line, which keeps line breaks inside texts safe from line-ending conversion |
 
 ## Columns
 
