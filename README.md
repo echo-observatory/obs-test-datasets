@@ -6,6 +6,8 @@ Test datasets for observatory purposes
 | Folder | Source | Articles | Words | Dates | Licence |
 |---|---|---|---|---|---|
 | [`wikinews-piracy-30`](wikinews-piracy-30/README.md) | English Wikinews, hand-picked on piracy, file sharing and DRM | 30 | 29,784 | 2004–2021 | CC BY 2.5 / public domain |
+| [`wikinews-quote-rich-100`](wikinews-quote-rich-100/README.md) | English Wikinews, hand-picked on science, technology and culture; every article quotes named people | 100 | 97,182 | 2005–2025 | CC BY 2.5 / CC BY 4.0 |
+| [`wikinews-repeated-claims-iran-nuclear-59`](wikinews-repeated-claims-iran-nuclear-59/README.md) | English Wikinews on Iran's nuclear programme, picked so the same actors restate the same positions across articles | 59 | 23,504 | 2005–2025 | CC BY 2.5 / CC BY 4.0 |
 | [`global-voices-cheese-181`](global-voices-cheese-181/README.md) | Global Voices (English), site search for "cheese" | 181 | 197,457 | 2006–2026 | CC BY 3.0 |
 | [`global-voices-cheese-8`](global-voices-cheese-8/README.md) | 8 articles of `global-voices-cheese-181`, picked to cover different situations; quick to run | 8 | 6,190 | 2008–2025 | CC BY 3.0 |
 
