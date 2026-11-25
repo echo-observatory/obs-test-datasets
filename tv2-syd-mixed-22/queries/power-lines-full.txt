@@ -1,0 +1,6 @@
+(
+  *elmast* OR *højspændingsledning* OR *elledning*
+  OR *højspændingsmast* OR luftledning* OR *kabellægning*
+  OR (jordkabel* AND strøm*) OR (kabel* AND højspænding*)
+  OR "400 kV" OR (elnet* AND udbygning*)
+)

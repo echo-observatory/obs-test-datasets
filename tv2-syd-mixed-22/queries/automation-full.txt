@@ -1,0 +1,5 @@
+(
+  *automatiser* OR *industrirobot* OR *robotteknologi*
+  OR cobot* OR (robot* AND produktion*) OR (robot* AND job*)
+  OR "kollaborativ* robot*" OR (robot* AND fabrik*) OR (robot* AND medarbejder*)
+)

@@ -1,0 +1,6 @@
+(
+  *datacenter* OR *datacentre* OR "*data center*" OR "*data centre*"
+  OR serverfarm* OR serverhal*
+  OR (hyperscal* AND data*) OR (hyperscal* AND comput*)
+  OR (hyperscale*)
+)

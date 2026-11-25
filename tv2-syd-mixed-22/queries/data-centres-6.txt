@@ -1,0 +1,4 @@
+(
+  *datacenter* OR *datacentre* OR "*data center*" OR "*data centre*"
+  OR serverfarm* OR serverhal*
+)

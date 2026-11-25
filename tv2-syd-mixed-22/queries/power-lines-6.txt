@@ -1,0 +1,4 @@
+(
+  *elmast* OR *højspændingsledning* OR *elledning*
+  OR *højspændingsmast* OR luftledning* OR *kabellægning*
+)

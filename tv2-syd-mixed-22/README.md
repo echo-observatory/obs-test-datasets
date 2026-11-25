@@ -19,6 +19,7 @@ The topic clusters give translators recurring names and terminology across docum
 | `articles.csv` | UTF-8 overview with the same metadata but without `text` |
 | [`index.md`](index.md) | Articles grouped by topic, with links to the originals |
 | [`LICENSE.md`](LICENSE.md) | CC BY 4.0 licence text |
+| [`queries/`](queries/) | Search queries for the three topic clusters, at four lengths each (see [Queries](#queries)) |
 
 - `id`: article ID in the source corpus; the raw filename is `<id>.json`.
 - `date`: publication date (`YYYY-MM-DD`), derived from the source timestamp in `Europe/Copenhagen`.
@@ -27,6 +28,22 @@ The topic clusters give translators recurring names and terminology across docum
 - `topic`: editorial grouping for this test set, not a source tag.
 - `text`: main article body, with paragraphs and subheadings separated by blank lines.
 - `word_count`: whitespace-separated word count of `text`, excluding title and summary.
+
+## Queries
+
+`queries/` holds a search query for each topic cluster, for tools that start from a corpus's query, such as the topic anchor and the article filter. Each topic has four queries of different lengths, named `<topic>-<n>.txt`: `n` is the number of alternatives joined by `OR` (`1`, `3` or `6`), or `full`. Every alternative of a shorter query is also in the longer ones, so between two queries of a topic only the length changes.
+
+The syntax is that of the ECHOlive query files: `AND` and `OR` in capitals, parentheses, `"phrases"`, and `*` wildcards at either end of a word. The full data-centre query is the one the actor-statement extraction MVP filtered on; the other two were written in its style for this test set. The vault's query compiler doesn't accept a wildcard at the start of a word, so these queries are for the pipeline's tools, not for fetching articles.
+
+Articles matched, in the title, standfirst or body, by ECHOlive's matching rules (wildcards, any case):
+
+| Topic | Articles | `-1` | `-3` | `-6` | `-full` | Alternatives in `-full` |
+|---|---:|---:|---:|---:|---:|---:|
+| `data-centres` | 3 | 2 | 3 | 3 | 3 | 9 |
+| `power-lines` | 5 | 5 | 5 | 5 | 5 | 10 |
+| `automation` | 4 | 4 | 4 | 4 | 4 | 9 |
+
+No query matches an article of another topic or of the other reporting. `data-centres-1` (`*datacenter*`) misses 130486, which uses only the plural forms *datacentre* and *datacentrene*.
 
 ## Source and modifications
 
