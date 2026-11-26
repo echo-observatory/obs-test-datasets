@@ -1,9 +1,12 @@
-# Wikipedia test dataset: 1,000 short passages on technology
+# Wikipedia test dataset: 1,000 claims on technology
 
-A dataset of 1,000 short passages about technology topics, taken from English
-[Wikipedia](https://en.wikipedia.org). Each passage is the first paragraph of an article, 25 to 125 words long.
-It was made as a stand-in for inferred claims while developing [`docs-to-map`](https://github.com/echo-observatory/docs-to-map):
-a list of short texts, with ids, on related topics, large enough to embed, map and cluster.
+A dataset of 1,000 claims about technology topics. Each claim is a short passage taken from English
+[Wikipedia](https://en.wikipedia.org): the first paragraph of an article, 25 to 125 words long.
+Unlike the article datasets in this repo, it is not a stand-in for pipeline input but for the claims the
+pipeline infers. It was made for developing [`docs-to-map`](https://github.com/echo-observatory/docs-to-map),
+which maps inferred claims: a list of short texts, with ids, on related topics, large enough to embed, map
+and cluster. The claims have only an id and a text, plus their source; they have no actor and are not in
+the form of inferred claims.
 The dataset is intended **for technical testing only**. It is not a representative sample of
 Wikipedia or of technology topics.
 
@@ -11,9 +14,9 @@ Wikipedia or of technology topics.
 
 | File | Description |
 |---|---|
-| `articles.jsonl` | One passage per line (UTF-8 JSON), see fields below |
-| `articles.csv` | The same records as a table, text included |
-| [`index.md`](index.md) | Human-readable list of the articles with links |
+| `claims.jsonl` | One claim per line (UTF-8 JSON), see fields below |
+| `claims.csv` | The same records as a table, text included |
+| [`index.md`](index.md) | Human-readable list of the source articles with links |
 
 Fields:
 
@@ -26,9 +29,9 @@ Fields:
 - `views_60d`: the article's page views over the 60 days before collection
 - `license`, `license_url`: CC BY-SA 4.0 for every passage
 - `attribution`: a ready-to-use credit line for the passage
-- `text`: the passage: the first paragraph of the article's lead section, as plain text
+- `text`: the claim: the first paragraph of the article's lead section, as plain text
 
-About 66,500 words in total: 25 to 125 words per passage (median 63). The articles were found through
+About 66,500 words in total: 25 to 125 words per claim (median 63). The articles were found through
 337 categories; the most frequent are artificial intelligence, consumer electronics, audio engineering,
 acoustics and internet terminology.
 
