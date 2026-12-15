@@ -1,0 +1,176 @@
+LABELLING RULES FOR NAMES
+
+Dataset: tv2-syd-mixed-22
+Labels:  names.jsonl, in this folder
+Rules of 2026-12-10, changed 2026-12-14
+
+
+WHAT A LABEL IS
+
+A label is an exact string in one document that must stand unchanged in the
+English translation. It has a kind: person (PERS on the labelling page) or
+organisation (ORG). Everything that is not labelled may be translated.
+
+Labels are made in the title and the text of each document. Other fields are
+not labelled. The labels are made with the label command of obs-translate.
+
+
+DECIDE EACH NAME IN THIS ORDER
+
+1. Is it a name?
+
+   A name keeps its capital letter in the middle of a sentence.
+
+   If the string only stands first in a sentence or a heading, it is a name
+   when it names one particular body: "Folketinget", "Beboerforeningen for
+   Ørum og omegn". A common noun alone is not a name there either:
+   "Foreningen", "Kommunen".
+
+   Common nouns for bodies are never names: "kommunen", "politiet",
+   "regeringen", "skolen", "foreningen".
+
+   A word for a kind of body is not a name, also when it is written with a
+   capital: "forskellen på byråd og Folketing". "Folketinget" is the name.
+
+2. A human being: person, always.
+
+   Real or fictional, in every form the document names them by.
+   Titles, roles and forms of address are not part of the name:
+   "dronning Margrethe" gives "Margrethe".
+
+   A title that stands alone is never labelled: "borgmesteren", "ministeren",
+   "statsministeren", "dronningen".
+
+3. An organisation that is not a location: organisation, always.
+
+   Company, party, ministry or authority, parliament, police district,
+   association, union, foundation, media outlet, sports club, band,
+   international body.
+
+   Also when it has an English name: "FN", "EU", "Folketinget".
+
+   A compound word that is itself the name of one particular body is
+   labelled whole: "SRSF-regering" names one particular government.
+
+   A unit inside an organisation is labelled only when its name holds the
+   organisation's name: "DOF-Sydvestjylland", "Metal Sønderjylland". A unit
+   named by its task alone is not labelled: "Færdselsafdelingen".
+
+   A company's name is labelled also where it stands for its product.
+   A product's own name is not labelled.
+
+4. A place: never.
+
+   Country, region, town, district, island, street, road, square, bridge,
+   nature area, national park, stadium, ground, hall.
+
+   Also when the sentence lets it act, or lets it stand for a government, a
+   team or a company: "Danmark har besluttet", "Vejle vandt kampen".
+
+5. An organisation whose name is also what its building or its area is
+   called: organisation only if the document shows it as one.
+
+   School, university, hospital, church, museum, theatre, library, court,
+   shop, hotel, restaurant, mill, culture house, "X Kommune", "Region X".
+
+   It is labelled only if at least one sentence in the document shows one of
+   these:
+
+   a. It acts or speaks, or another body works with it:
+      "Tønder Kommune har besluttet", "ifølge Lysabild Skole",
+      "samarbejder med Herningsholm Erhvervsskole & Gymnasier".
+   b. A job or an office is given with it:
+      "rektor på Lysabild Skole", "borgmester i Tønder Kommune".
+   c. It owns, gives or receives something:
+      "overdrage projektet til Hedensted kommune",
+      "penge til Elstrup Mølle".
+
+   If no sentence shows one of these, it is not labelled. Where something is,
+   goes, comes from or happens never counts: "til Lysabild Skole",
+   "i Vejle kommune", a name set after a heading to say where a project is.
+
+   Each spelling is judged by itself. "Hedensted kommune" receives the
+   project and is labelled. "Hedensted Kommune" stands only where the text
+   says where a project is, and is not labelled.
+
+6. Anything else: never.
+
+   Titles and roles, events, laws, agreements, products, works, prizes,
+   project names, nationalities and languages, animals, ships, storms.
+
+
+THE STRING
+
+- The label is the name exactly as written: the same letters, capitals,
+  hyphens and spaces.
+
+- The whole name, not a part of it: "Hedensted kommune", not "Hedensted".
+
+- A web ending after a company's name is not part of the name: the label is
+  "Energinet" where the text says "Energinet.dk". Energinet is the company,
+  and energinet.dk is its web page.
+
+- A web address that spells an organisation's name another way is a form of
+  that name and is labelled: "tvsyd.dk" beside "TV SYD".
+
+- Without title or role: "Anne Hansen", not "borgmester Anne Hansen".
+
+- Without the genitive s: "Anne Hansen" in "Anne Hansens", "Vejle Boldklub"
+  in "Vejle Boldklubs". An s that belongs to the name itself stays.
+
+- A place inside an organisation's name is part of that name:
+  "Aabenraa Kommune" is one name, and a lone "Aabenraa" is a place.
+
+- A person or an organisation inside a place's name is part of the place:
+  "H.C. Andersens Boulevard", "VB Parken".
+
+- A person inside an organisation's name is part of the organisation's name.
+
+- Each string is judged by itself, through the steps. A label then marks
+  every place where that string stands in the document. A person or an
+  organisation can have several labels in one document: the full name, a
+  surname or a first name alone, a short form, another spelling.
+
+- An abbreviation is labelled only if it stands alone at least once in the
+  document, as a word of its own. It does not stand alone in brackets
+  ("Dansk Industri (DI)", "Erik Buhl (V)") or inside a compound word
+  ("DI-formand").
+
+- A name that is split over a line break cannot be labelled and is left.
+
+
+FIXED ANSWERS
+
+Two steps still depend on the person who labels: step 1, whether a string that
+stands first in a sentence names one particular body, and step 5, whether a
+sentence shows the organisation as one. Both have a fixed answer when the
+document does not show it: it is not a name, and it is not labelled.
+
+
+WORKED EXAMPLE: DOCUMENT 5549, "Millioner til flere cykelstier"
+
+Labelled, all as organisation (5 strings):
+
+  Folketinget          step 3; stands inside "Folketingets"
+  Enhedslisten         step 3
+  Vejle Boldklub       step 3; stands inside "Vejle Boldklubs"
+  Beboerforeningen for Ørum og omegn
+                       steps 1 and 3; it stands first in its sentence and
+                       names one particular association
+  Hedensted kommune    step 5; it takes over the project and will build and
+                       run it
+
+Not labelled:
+
+  "Hedensted Kommune": step 5. In this spelling it stands only in two
+  headings that say where a project is.
+
+  The other municipalities ("Billund Kommune", "Tønder Kommune", "Vejle
+  kommune" and so on): step 5. The text only says where each project is.
+
+  "Lysabild Skole", "Skærbæk Kommuneskole", "Skærbæk Realskole",
+  "Fladhøjskolen", "Billunds Rideskole": step 5. They are only destinations.
+
+  "Nationalpark Vadehavet", "VB Parken", every town and every road: step 4.
+
+  The document names no persons.

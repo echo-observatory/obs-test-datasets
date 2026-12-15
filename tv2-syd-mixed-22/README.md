@@ -20,6 +20,7 @@ The topic clusters give translators recurring names and terminology across docum
 | [`index.md`](index.md) | Articles grouped by topic, with links to the originals |
 | [`LICENSE.md`](LICENSE.md) | CC BY 4.0 licence text |
 | [`queries/`](queries/) | Search queries for the three topic clusters, at four lengths each (see [Queries](#queries)) |
+| [`labels/`](labels/) | The names in each article that a translation must keep as written, labelled by hand, and the rules they were labelled by (see [Name labels](#name-labels)) |
 
 - `id`: article ID in the source corpus; the raw filename is `<id>.json`.
 - `date`: publication date (`YYYY-MM-DD`), derived from the source timestamp in `Europe/Copenhagen`.
@@ -44,6 +45,19 @@ Articles matched, in the title, standfirst or body, by ECHOlive's matching rules
 | `automation` | 4 | 4 | 4 | 4 | 4 | 9 |
 
 No query matches an article of another topic or of the other reporting. `data-centres-1` (`*datacenter*`) misses 130486, which uses only the plural forms *datacentre* and *datacentrene*.
+
+## Name labels
+
+`labels/names.jsonl` holds the names that a translation must keep exactly as written: 177 labels in the 22 articles, 61 persons and 116 organisations. They were labelled by hand in the title and the text of each article, to measure how many of them a translation tool finds and keeps. [`labels/labelling-rules.txt`](labels/labelling-rules.txt) gives the rules. Places are not labelled.
+
+The file has one record per article:
+
+- `file`, `id`: the article, as the name of its file (`articles.jsonl`) and its `id` there.
+- `text_sha256`: SHA-256 of the article's `text` in UTF-8, as it was when labelled. Labels count only while the text is unchanged.
+- `labelled`: `true` when the whole article has been gone through.
+- `names`: the labels, each `{"name", "kind"}`. `kind` is `person` or `organisation`.
+
+A label is a string, not a position: it stands for every place where that string is in the article's title and text.
 
 ## Source and modifications
 
