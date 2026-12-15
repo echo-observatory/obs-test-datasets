@@ -14,3 +14,14 @@ Test datasets for observatory purposes
 
 Each folder documents how its articles were selected and how to credit them.
 The Global Voices search matches "cheese" anywhere in a post, so many of its articles are not about cheese.
+
+## Queries
+
+[`queries/`](queries/) holds search queries the team developed and used on real corpora, for tools that start from a corpus's query, such as the topic anchor. They come with no articles. Each is cut to shorter lengths: `<topic>-<n>.txt` keeps the first `n` alternatives joined by `OR`, and `<topic>-full.txt` is the query as developed.
+
+| Topic | Alternatives in `-full` | Shorter versions |
+|---|---:|---|
+| `atomkraft` | 3 | `-1` |
+| `lynetteholm` | 6 | `-1`, `-3` |
+
+Queries that go with a dataset's articles are in that dataset's folder, e.g. [`tv2-syd-mixed-22/queries/`](tv2-syd-mixed-22/README.md#queries).

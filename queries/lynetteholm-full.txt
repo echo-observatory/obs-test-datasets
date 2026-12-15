@@ -1,0 +1,1 @@
+Lynetteholm* OR (kystsikring* AND københavn*) OR (klimatilpas* AND københavn*) OR (klimasikr* AND københavn*) OR (stormflodssikr* AND københavn*) OR (kystbeskyttelse* AND københavn)
