@@ -17,6 +17,8 @@ Each holds its articles in `articles.jsonl`.
 | [`global-voices-cheese-181`](global-voices-cheese-181/README.md) | Global Voices (English), site search for "cheese" | 181 | 197,457 | 2006–2026 | CC BY 3.0 |
 | [`global-voices-cheese-8`](global-voices-cheese-8/README.md) | 8 articles of `global-voices-cheese-181`, picked to cover different situations; quick to run | 8 | 6,190 | 2008–2025 | CC BY 3.0 |
 | [`tv2-syd-mixed-22`](tv2-syd-mixed-22/README.md) | TV SYD (Danish), longer reporting and technology story clusters for Danish-to-English translation | 22 | 14,282 | 2011–2020 | CC BY 4.0 |
+| [`tv2-syd-wolves-88`](tv2-syd-wolves-88/README.md) | TV SYD (Danish), headline or standfirst matching `ulv*` (wolf), for translation testing | 88 | 17,029 | 2010–2019 | CC BY 4.0 |
+| [`tv2-syd-farming-941`](tv2-syd-farming-941/README.md) | TV SYD (Danish), any text matching `landbrug*` (farming), for translation testing | 941 | 189,593 | 2010–2020 | CC BY 4.0 |
 
 The Global Voices search matches "cheese" anywhere in a post, so many of its articles are not about cheese.
 
